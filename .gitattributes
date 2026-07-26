@@ -1,0 +1,3 @@
+# Normalise line endings in the repo. This project gets worked on from more
+# than one machine, and without this every checkout churns the whole tree.
+* text=auto eol=lf

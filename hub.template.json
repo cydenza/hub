@@ -1,0 +1,8 @@
+{
+  "hub": 1,
+  "name": { "ko": "프로젝트 이름", "en": "Project Name" },
+  "tagline": { "ko": "한 줄 설명.", "en": "One line about it." },
+  "tags": ["Next.js"],
+  "status": "live",
+  "order": 50
+}

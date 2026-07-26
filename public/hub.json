@@ -1,0 +1,12 @@
+{
+  "hub": 1,
+  "name": { "ko": "허브", "en": "Hub" },
+  "tagline": {
+    "ko": "이 페이지. Vercel 계정을 읽어서 나머지 프로젝트를 모아 보여줍니다.",
+    "en": "This page. Reads the Vercel account and collects the rest."
+  },
+  "tags": ["Next.js", "TypeScript", "Vercel API"],
+  "status": "live",
+  "order": 0,
+  "hidden": true
+}
